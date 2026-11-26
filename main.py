@@ -8,8 +8,8 @@ import os
 
 # The excuse. Razor-sharp single line, well under the 200-char cap.
 EXCUSE = (
-    "Skipping the sync — I told my calendar to auto-decline pointless meetings "
-    "and it cleared the whole series, which feels less like a bug than a verdict."
+    "Sorry I missed the sync — my calendar read 'could have been an email' "
+    "and declined it for me. First time software's ever been on my side."
 )
 
 

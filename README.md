@@ -24,8 +24,8 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 
 ## The entry
 
-> Skipping the sync — I told my calendar to auto-decline pointless meetings and
-> it cleared the whole series, which feels less like a bug than a verdict.
+> Sorry I missed the sync — my calendar read 'could have been an email' and
+> declined it for me. First time software's ever been on my side.
 
 ## Bounty
 
